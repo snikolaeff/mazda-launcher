@@ -2,13 +2,9 @@
 
 ![Mazda launcher installed in car](docs/images/mazda-launcher.jpg)
 
-Minimal dark-theme Android launcher for aftermarket car head units. Clean home screen with clock, date, and four configurable app tiles. All Apps opens a full grid.
+An Android launcher inspired by the original Mazda Tribute factory stereo. Features six programmable shortcut buttons and volume control using an on-screen rotary knob.
 
-Built for a 9" 1280×720 Android 13 head unit in a Porsche Cayenne 9PA (2002–2010), but should work on any landscape Android head unit running API 26+.
-
----
-
-![carlauncher home screen](screenshots/home_configured.png)
+Designed for a 9" 1280×720 Android 13 head unit installed in a Mazda Tribute. Should also work on other landscape Android head units running API 26+.
 
 ---
 
@@ -19,6 +15,7 @@ Built for a 9" 1280×720 Android 13 head unit in a Porsche Cayenne 9PA (2002–2
 In Android Studio: **Build → Build Bundle(s) / APK(s) → Build APK(s)**
 
 The APK will be at:
+
 ```
 app/build/outputs/apk/debug/carlauncher.apk
 ```
@@ -50,13 +47,13 @@ If no dialog appears, set it manually in **Settings → Apps → Default Apps �
 
 ---
 
-### 5. Assign App Tiles
+### 5. Assign Shortcut Buttons
 
-The three left tiles on the home screen are configurable:
+All six shortcut buttons are programmable:
 
-1. **Tap** any tile (shows `+` / "Tap to set")
+1. **Tap** a button to assign an app
 2. Pick the app from the list
-3. **Long-press** any tile at any time to reassign it
+3. **Long-press** a button at any time to reassign it
 
 ![Tap to set tiles](screenshots/home_empty.png)
 
@@ -87,7 +84,7 @@ Tap **All Apps** to browse every installed app. Long-press any app to add it to 
 | App not visible after install | Press Home button — launchers don't appear in the app drawer |
 | No install prompt when tapping APK | Go to Settings → Apps → Special App Access → Install Unknown Apps → File Manager → Allow |
 | Launcher reverts after reboot | Settings → Apps → Default Apps → Home App → select carlauncher |
-| Tiles reset after update | Long-press each tile and reassign |
+| Shortcut buttons reset after update | Long-press each button and reassign |
 | Update button says no APK found | Make sure the file is named exactly `carlauncher.apk` and is at the root of the USB stick |
 | Factory settings locked | Try password `8888` or `3368` |
 
