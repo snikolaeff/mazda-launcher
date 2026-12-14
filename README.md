@@ -1,5 +1,7 @@
 # carlauncher
 
+![Mazda launcher installed in car](docs/images/mazda-launcher.jpg)
+
 Minimal dark-theme Android launcher for aftermarket car head units. Clean home screen with clock, date, and four configurable app tiles. All Apps opens a full grid.
 
 Built for a 9" 1280×720 Android 13 head unit in a Porsche Cayenne 9PA (2002–2010), but should work on any landscape Android head unit running API 26+.
