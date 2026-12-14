@@ -1,0 +1,12 @@
+<resources>
+    <color name="background">#111416</color>
+    <color name="text_primary">#F2F0EA</color>
+    <color name="text_secondary">#92989A</color>
+    <color name="divider">#303638</color>
+    <color name="item_pressed">#26D6A64A</color>
+    <color name="app_label">#F2F0EA</color>
+
+    <color name="accent">#D6A64A</color>
+    <color name="tile_background">#1B2022</color>
+    <color name="tile_pressed">#303638</color>
+</resources>

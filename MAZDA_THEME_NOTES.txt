@@ -1,0 +1,9 @@
+Mazda Tribute launcher theme update
+
+- Home screen background: app/src/main/res/drawable-nodpi/mazda_stereo.png
+- Six compact app shortcuts are overlaid on the stereo preset keys 1–6.
+- Tap an assigned shortcut to launch its app; long-press to reassign it.
+- Date, clock and the standalone CarPlay tile have been removed.
+- Existing shortcut preferences are retained using the project's existing slot-key mapping.
+
+Open this folder in Android Studio and sync/build the project. The local.properties file is intentionally omitted so Android Studio can select the Android SDK on the target computer.
